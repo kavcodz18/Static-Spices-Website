@@ -1,0 +1,121 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Kanchenjunga:wght@400;500;600;700&display=swap');
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Kanchenjunga", sans-serif;
+}
+
+#navbar {
+    position:sticky;
+    margin-top: 0;
+    margin-left:0;
+    padding:5px;
+    box-shadow:5px 5px 20px rgba(0,0,0,0.5);
+    background-color:brown;
+}
+
+.navbar .navbar-brand{
+    font-size: 25px;
+    font-weight: 800px;
+}
+#navbarSupportedContent {
+    border-bottom:2px solid transparent;
+}
+#navbarSupportedContent a:hover {
+    border-bottom:2px solid white;
+}
+#navbarSupportedContent button {
+    border-radius:15px;
+}
+
+section {
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center ;
+}
+#home {
+    background-image: linear-gradient(rgba(0,0,0,0.1),rgba(0,0,0,0.1)),url("../img/img\ 1.png");
+    background-size:cover;
+    background-position: center;
+    flex-direction: column;
+}
+#home h1{
+    font-size:100px;
+    color:white;
+    letter-spacing:3px;
+
+}
+#home .input-group{
+    width:25%;
+    height:40px;
+}
+
+ .signin {
+    background-color: brown !important;
+    color: white;
+ }
+
+ #about {
+    background-color: rgb(228, 166, 179);
+ }
+
+ #about h1{
+    font-weight:800;
+    font-size:50px;
+    color:brown;
+ }
+
+ #about p{
+    color:brown;
+ }
+ #products{
+    background-color:rgb(210, 198, 198);
+
+ } 
+ #products h1{
+    font-size: 50px;
+    font-weight:800;
+ }
+ .card {
+    width:275px;
+    height:300px; 
+    border:none !important;
+    box-shadow:15px 20px 20px rgba(0,0,0,0.3),
+               inset 4px 4px 10px white;
+    border-radius: 5px;
+    overflow:hidden;
+    justify-content:center;
+    align-items:center;
+    margin:20px 60px;
+ }
+ #contact img {
+    height:100%
+ }
+
+ .box {
+    width:80% !important;
+    background:rgb(33, 31, 31);
+ }
+ form {
+    display:flex;
+    flex-direction: column;
+
+ }
+ #contact {
+    background-color: rgb(79, 74, 74);
+ }
+ #contact textarea {
+    margin: 10px 0px;
+ }
+ li {
+    color:white;
+    font-size: larger;
+
+ }
